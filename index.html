@@ -79,7 +79,7 @@
 </style>
 </head>
 <body>
-<div class="nav-shell"><nav class="wrap"><a class="brand" href="#top"><img src="icon-192.png" alt="VCQ logo">VCQ Apps</a><div class="nav-links"><a href="#apps">Apps</a><a href="#ecosystem">Ecosystem</a><a href="https://play.google.com/store/apps/developer?id=VCQ">Google Play</a></div><a class="nav-cta" href="#apps">Explore apps</a></nav></div>
+<div class="nav-shell"><nav class="wrap"><a class="brand" href="#top"><img src="icon-192.png" alt="VCQ logo">VCQ Apps</a><div class="nav-links"><a href="#apps">Apps</a><a href="#ecosystem">Ecosystem</a><a href="blog/">Blog</a><a href="https://play.google.com/store/apps/developer?id=VCQ">Google Play</a></div><a class="nav-cta" href="#apps">Explore apps</a></nav></div>
 <main id="top">
 <section class="hero wrap"><div><span class="eyebrow">INDEPENDENT APP STUDIO</span><h1><span class="hero-gradient">Apps for curious minds and better days.</span></h1><p>VCQ creates focused Android experiences for play, self-discovery, cycle wellness and lasting habits. Four products. Four distinct worlds. One thoughtful portfolio.</p><div class="hero-actions"><a class="btn primary" href="#apps">Explore the portfolio</a><a class="btn secondary" href="https://play.google.com/store/apps/developer?id=VCQ">View VCQ on Google Play</a></div><div class="stats"><div class="stat"><strong>4</strong><span>Official apps</span></div><div class="stat"><strong>Android</strong><span>Available on Google Play</span></div><div class="stat"><strong>VCQ</strong><span>One connected publisher identity</span></div></div></div></section>
 <section class="section wrap" id="apps"><div class="section-head reveal"><div><span class="eyebrow">THE PORTFOLIO</span><h2>Choose your next experience.</h2></div><p>Each app has its own visual world and purpose, supported by a dedicated official website and Google Play listing.</p></div><div class="app-grid">
@@ -89,6 +89,35 @@
 <article class="app-card reveal" style="--glow:rgba(48,232,255,.43)"><div class="app-top"><img class="app-icon" src="assets/habitai.png" alt="HabitAI app icon"><span class="category">HABIT BUILDING</span></div><h3>HabitAI</h3><p>Build routines with AI coaching, predictive streak support, Health Connect automation, social challenges and behavioral analytics.</p><div class="app-tags"><span>AI habit coach</span><span>Streaks</span><span>Health Connect</span><span>Challenges</span></div><div class="card-actions"><a class="card-link" href="https://vcqapp-hub.github.io/habitai/">Visit website ↗</a><a class="store-link" href="https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker">Google Play</a></div></article>
 </div></section>
 <section class="section wrap" id="ecosystem"><div class="ecosystem"><div class="ecosystem-copy reveal"><span class="eyebrow">ONE PORTFOLIO</span><h2>Different goals. A shared design philosophy.</h2><p>VCQ products focus on clear interaction, focused utility and memorable visual identity. Move from play to reflection, wellness and consistency without losing the sense of a connected studio.</p></div><div class="journey reveal"><a class="journey-row" href="https://vcqapp-hub.github.io/tricky-words/"><img src="assets/tricky-words.png" alt=""><div><b>Learn & play</b><span>Tricky Words</span></div><div class="arrow">→</div></a><a class="journey-row" href="https://vcqapp-hub.github.io/celestia/"><img src="assets/celestia.png" alt=""><div><b>Understand & reflect</b><span>Celestia</span></div><div class="arrow">→</div></a><a class="journey-row" href="https://vcqapp-hub.github.io/herbloom/"><img src="assets/her-bloom.png" alt=""><div><b>Support your rhythm</b><span>Her Bloom</span></div><div class="arrow">→</div></a><a class="journey-row" href="https://vcqapp-hub.github.io/habitai/"><img src="assets/habitai.png" alt=""><div><b>Build consistency</b><span>HabitAI</span></div><div class="arrow">→</div></a></div></div></section>
+
+<section id="blog" style="padding:72px 0"><div class="wrap container" style="width:min(1180px,92%);margin:auto">
+  <div style="margin-bottom:26px">
+    <span style="display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;background:rgba(104,232,255,.08);color:#68e8ff">RESEARCH BLOG &amp; GUIDES</span>
+    <h2 style="margin:12px 0 8px">VCQ Research Blog &amp; Guides</h2>
+    <p style="color:#9fa9c4;max-width:680px">Evidence-based guides connecting science, habits, puzzles and astronomy.</p>
+  </div>
+  <div id="vcq-blog-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px"></div>
+  <div style="margin-top:22px"><a href="blog/" style="display:inline-flex;padding:12px 18px;border-radius:14px;font-weight:800;background:#68e8ff;color:#070a16">Browse All Guides →</a></div>
+</div></section>
+<script>
+(function(){
+  var g=document.getElementById('vcq-blog-grid');
+  if(!g) return;
+  function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  fetch('blog/posts.json').then(function(r){return r.ok?r.json():[];}).then(function(posts){
+    if(!posts||!posts.length){
+      g.innerHTML='<a href="blog/" style="display:block;padding:20px;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055)"><b>Latest Guides</b><p style="margin:6px 0 0;color:#9fa9c4;font-size:14px">Read evidence-based guides in our Blog section.</p></a>';
+      return;
+    }
+    g.innerHTML=posts.slice(0,3).map(function(p){
+      return '<a href="blog/'+encodeURIComponent(p.filename)+'" style="display:block;padding:22px;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055)">'+
+        '<div style="font-size:12px;font-weight:800;color:#68e8ff">'+esc(p.app_name||'')+' · '+esc(p.date)+'</div>'+
+        '<h3 style="margin:8px 0 6px;font-size:19px">'+esc(p.title)+'</h3>'+
+        '<p style="margin:0;color:#9fa9c4;font-size:14px">'+esc(p.description||'')+'</p></a>';
+    }).join('');
+  }).catch(function(){});
+})();
+</script>
 <section class="closing wrap reveal"><span class="eyebrow">EXPLORE VCQ</span><h2>One place for every VCQ experience.</h2><p>Use this official hub to discover the portfolio, verify canonical product identities and continue to each app's dedicated website or Google Play listing.</p><div class="hero-actions"><a class="btn primary" href="#apps">Browse all apps</a><a class="btn secondary" href="https://play.google.com/store/apps/developer?id=VCQ">VCQ on Google Play</a></div></section>
 </main>
 <footer class="footer"><div class="wrap footer-row"><span>© 2026 VCQ. Independent Android app studio.</span><span>Tricky Words · Celestia · Her Bloom · HabitAI</span></div></footer>
