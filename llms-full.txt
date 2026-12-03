@@ -94,3 +94,10 @@ Summary: Ever wondered why 'ghoti' equals fish? Explore the bizarre linguistics 
   - English orthography is notoriously inconsistent; embracing 'tricky' words is actually a high-level cognitive exercise.
   - Engaging in low-stress word puzzles acts as a productive, restorative pause that combats daily sensory overload.
   - Consistent, light cognitive stimulation through word games supports long-term mental agility and vocabulary retention.
+
+### Stop Logging Habits: 2‑Minute Micro‑Habits That Run Themselves
+URL: https://vcqapp-hub.github.io/blog/habitai-stop-logging-habits-2-minute-micro-habits-that-run-themselves.html
+Summary: Discover how a 2‑minute if‑then habit can replace endless logging, with science‑backed tricks, a surprise night‑sky feature, and HabitAI’s frictionless automation—all in under five minutes a day.
+  - Two‑minute if‑then cues turn vague intentions into automatic triggers
+  - HabitAI’s Google Health Connect sync erases manual entry friction
+  - A surprise nightly sky‑check habit adds delight while reinforcing consistency
