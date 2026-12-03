@@ -101,3 +101,10 @@ Summary: Discover how a 2‑minute if‑then habit can replace endless logging, 
   - Two‑minute if‑then cues turn vague intentions into automatic triggers
   - HabitAI’s Google Health Connect sync erases manual entry friction
   - A surprise nightly sky‑check habit adds delight while reinforcing consistency
+
+### Is Cycle Syncing Real? The Neuroscience of Your Monthly Shift
+URL: https://vcqapp-hub.github.io/blog/herbloom-is-cycle-syncing-real-the-neuroscience-of-your-monthly-shift.html
+Summary: Discover the science of cycle syncing. Learn how neurotransmitters shift and why your productivity isn't linear based on 2025 PubMed research. Cycle smarter.
+  - The 'Neurotransmitter Symphony' means your brain chemistry—not just your hormones—changes every week.
+  - Luteal phase variability is normal; your cycle can change length from month to month, requiring flexible tracking.
+  - Physical strength and motor control (tremors) fluctuate biologically, making 'off days' in the gym a data point, not a failure.
