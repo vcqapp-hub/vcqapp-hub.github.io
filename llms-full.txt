@@ -234,3 +234,10 @@ Summary: Discover why 'quiz' sounds like 'quis' and how 2-minute word puzzles bo
   - The word 'quiz' likely derives from the Latin 'quis', linking the concept of a puzzle to the fundamental human question of 'who' or 'what'.
   - Two-minute daily word puzzles act as 'productive relaxation', lowering stress while maintaining cognitive flexibility during idle moments.
   - Offline word search games provide a 'mental sanctuary' that prevents cognitive decline without the distraction of social media feeds.
+
+### Your 300-Item To-Do List Is Cognitive Debt: The 2-Minute Reset
+URL: https://vcqapp-hub.github.io/blog/habitai-your-300-item-to-do-list-is-cognitive-debt-the-2-minute-reset.html
+Summary: Stop drowning in task debt. Learn how to use 2-minute implementation intentions to clear mental clutter and rebuild your focus using behavioral science.
+  - Task debt is a cognitive load that triggers procrastination; prune your list to lower the barrier to entry.
+  - Implementation intentions (If-Then planning) automate decision-making, effectively offloading your willpower to your environment.
+  - The 2-minute micro-habit reset isn't about productivity—it's about protecting your brain from the exhaustion of constant prioritization.
