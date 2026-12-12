@@ -290,3 +290,10 @@ Summary: Venus, Mars, and Mercury are visible tonight. Learn how to use live NAS
   - Your brain consolidates memories during REM sleep, a process that can be tracked and interpreted using live astronomical data.
   - Venus, Mars, and Mercury are currently visible tonight, offering a real-time celestial backdrop for your dream journal.
   - Synchronicity is not magic; it is the intersection of your personal psychological patterns and objective cosmic events.
+
+### Stop the Doom-Scroll: Use If-Then Logic to Hack Your Morning Habits
+URL: https://vcqapp-hub.github.io/blog/habitai-stop-the-doom-scroll-use-if-then-logic-to-hack-your-morning-habi.html
+Summary: Break the cycle of morning doom-scrolling. Learn how to use if-then planning and HabitAI to automate your productivity and reclaim your focus in just 2 minutes.
+  - Willpower is a finite, unreliable resource; use 'If-Then' planning to move habits into your subconscious.
+  - The intention-behavior gap is closed by reducing friction, not by trying harder.
+  - Automating data collection via Health Connect eliminates the cognitive tax of tracking your own progress.
