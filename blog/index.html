@@ -32,6 +32,38 @@ h2{font-size:clamp(22px,3vw,29px);margin:32px 0 10px}
 .faq-item h3{margin:0 0 6px 0;font-size:17px}
 .refs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:32px;font-size:14px}
 .refs a{color:var(--accent);text-decoration:underline;word-break:break-word}
+.hero-cover{width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:22px;border:1px solid var(--line);margin:20px 0 26px;display:block;box-shadow:0 22px 54px rgba(0,0,0,.22)}
+.article-fig{margin:24px 0 28px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:0 18px 44px rgba(0,0,0,.16)}
+.article-fig img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.article-fig figcaption{padding:12px 18px;font-size:13px;color:var(--muted);line-height:1.45;border-top:1px solid var(--line)}
+.app-spotlight-fig{margin:26px 0 28px;border-radius:22px;border:1px solid var(--line);background:var(--card);padding:20px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:center}
+.app-spotlight-fig img{max-width:340px;max-height:440px;width:100%;height:auto;object-fit:contain;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.app-spotlight-fig.wide-shot img{max-width:520px;max-height:360px}
+.app-spotlight-meta{flex:1;min-width:220px;display:grid;gap:10px;align-content:center}
+.post-card-cover{width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-bottom:14px;display:block}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 22px;margin:20px 0 26px;font-size:14px}
+.toc ol{margin:8px 0 0;padding-left:20px;display:grid;gap:4px}
+.toc a{color:var(--accent);font-weight:600}
+.pull-quote{margin:28px 0;padding:22px 26px;border-left:5px solid var(--accent);background:var(--card);border-radius:0 18px 18px 0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;font-size:clamp(20px,2.5vw,25px);font-weight:700;line-height:1.35}
+.svg-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:26px 0}
+.svg-card figcaption{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.myth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:20px 0 28px}
+.myth-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.myth-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.08em;margin-bottom:8px}
+.myth-b{background:rgba(248,113,113,.16);color:#f87171}
+.fact-b{background:rgba(16,185,129,.16);color:#10b981;margin-top:10px}
+.cmp-wrap{overflow-x:auto;margin:22px 0 28px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.cmp-table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+.cmp-table caption{text-align:left;padding:14px 18px 10px;font-weight:800;font-size:15px}
+.cmp-table th,.cmp-table td{padding:12px 16px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.cmp-table th{background:rgba(104,232,255,.08);color:var(--accent);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.steps-grid{display:grid;gap:12px;margin:18px 0 26px}
+.step-row{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.step-num{min-width:34px;height:34px;border-radius:10px;background:var(--accent);color:var(--accent-text);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px}
+.eeat-bar{margin:22px 0;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.related-card{display:block;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.related-card h4{margin:6px 0 4px;font-size:16px;line-height:1.3}
 .cta-box{margin-top:34px;padding:24px;border-radius:22px;background:var(--card);border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:24px}
 .post-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
@@ -60,6 +92,21 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
     <div class="grid">
             <article class="post-card">
               <div>
+                <a href="herbloom-why-the-luteal-phase-feels-like-bricks-solving-cycle-fatigue.html"><img class="post-card-cover" src="covers/herbloom-why-the-luteal-phase-feels-like-bricks-solving-cycle-fatigue.jpg" alt="Why the Luteal Phase Feels Like Bricks: Solving Cycle Fatigue" loading="lazy" decoding="async" /></a>
+                <div class="tag">Her Bloom Cycle Sync · 2026-12-20</div>
+                <h3><a href="herbloom-why-the-luteal-phase-feels-like-bricks-solving-cycle-fatigue.html">Why the Luteal Phase Feels Like Bricks: Solving Cycle Fatigue</a></h3>
+                <p>Struggling with &#x27;luteal bricks&#x27; and heavy fatigue? Discover the science of hormone shifts and how cycle-syncing restores your energy and autonomy.</p>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+                <a class="btn" href="herbloom-why-the-luteal-phase-feels-like-bricks-solving-cycle-fatigue.html">Read Guide →</a>
+                <a style="color:var(--muted);font-size:13px;font-weight:700" href="https://vcqapp-hub.github.io/herbloom/">App Site ↗</a>
+              </div>
+            </article>
+            
+
+            <article class="post-card">
+              <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-19</div>
                 <h3><a href="trickywords-why-your-brain-craves-this-10-second-word-puzzle-ritual.html">Why Your Brain Craves This 10-Second Word Puzzle Ritual</a></h3>
                 <p>Stop the mindless scrolling. Discover why a 10-second word puzzle ritual is the ultimate cognitive sanctuary for your daily commute and mental well-being.</p>
@@ -73,6 +120,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-18</div>
                 <h3><a href="celestia-your-dreams-are-reality-glitches-why-the-stars-hold-the-key.html">Your Dreams Are Reality Glitches: Why the Stars Hold the Key</a></h3>
                 <p>Stop scrolling: Your dreams aren&#x27;t random. Discover the intersection of REM neuroscience and live NASA sky data to decode your subconscious patterns tonight.</p>
@@ -86,6 +134,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-17</div>
                 <h3><a href="celestia-why-your-dreams-feel-so-real-bridging-rem-science-and-stargazing.html">Why Your Dreams Feel So Real: Bridging REM Science and Stargazing</a></h3>
                 <p>Stop ignoring your dreams. Discover how your subconscious and the night sky intersect using NASA data and dream analysis to decode your 2026 future.</p>
@@ -99,6 +148,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-18</div>
                 <h3><a href="habitai-stop-logging-your-steps-the-2-minute-habit-reset-that-actually-w.html">Stop Logging Your Steps: The 2-Minute Habit Reset That Actually Works</a></h3>
                 <p>Stop overcomplicating your morning routine. Discover how to use 2-minute &#x27;If-Then&#x27; habits to automate your success without the crushing weight of manual tracking.</p>
@@ -112,6 +162,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-17</div>
                 <h3><a href="trickywords-why-your-brain-craves-puzzles-the-science-of-productive-relaxati.html">Why Your Brain Craves Puzzles: The Science of Productive Relaxation</a></h3>
                 <p>Stop feeling guilty about your screen time. Discover how &#x27;Tricky Words&#x27; turns daily word puzzles into a science-backed ritual for cognitive preservation and focus.</p>
@@ -125,6 +176,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-17</div>
                 <h3><a href="herbloom-stop-blaming-your-luteal-phase-the-science-of-cycle-synced-energ.html">Stop Blaming Your Luteal Phase: The Science of Cycle-Synced Energy</a></h3>
                 <p>Stop feeling like your body is an enemy. Discover how to sync your nutrition and workouts to your cycle with evidence-based strategies for lasting energy.</p>
@@ -138,6 +190,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-17</div>
                 <h3><a href="habitai-stop-logging-your-steps-how-to-reclaim-your-focus-in-under-2-min.html">Stop Logging Your Steps: How to Reclaim Your Focus in Under 2 Minutes</a></h3>
                 <p>Stop manual tracking fatigue. Learn how &#x27;If-Then&#x27; planning and HabitAI&#x27;s automated sync eliminate decision paralysis and restore your sense of control instantly.</p>
@@ -151,6 +204,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-16</div>
                 <h3><a href="trickywords-why-your-brain-craves-a-sanctuary-the-magic-of-word-puzzles.html">Why Your Brain Craves a Sanctuary: The Magic of Word Puzzles</a></h3>
                 <p>Discover how relaxing word games like Tricky Words boost mental agility. Explore the cognitive science of puzzles and find your daily brain sanctuary today.</p>
@@ -164,6 +218,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-16</div>
                 <h3><a href="herbloom-stop-blaming-your-luteal-phase-the-science-of-cycle-syncing-nutr.html">Stop Blaming Your Luteal Phase: The Science of Cycle-Syncing Nutrition</a></h3>
                 <p>Stop blaming your luteal phase for exhaustion. Discover how to sync your meals and life to your hormonal rhythm with evidence-based cycle-syncing insights.</p>
@@ -177,6 +232,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-16</div>
                 <h3><a href="habitai-stop-trying-to-be-productive-the-5-minute-reset-that-actually-wo.html">Stop Trying to Be Productive: The 5-Minute Reset That Actually Works</a></h3>
                 <p>Stop blaming laziness for your lack of progress. Discover how &#x27;If-Then&#x27; planning and HabitAI&#x27;s automated tracking eliminate decision fatigue for good.</p>
@@ -190,6 +246,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-15</div>
                 <h3><a href="celestia-when-three-planets-paint-the-sky-your-dreams-find-their-map.html">When Three Planets Paint the Sky, Your Dreams Find Their Map</a></h3>
                 <p>Stargazers, dreamers, and astrology lovers, discover how Celestia turns tonight’s planetary lineup into personal insight, blending REM science with celestial symbolism.</p>
@@ -203,6 +260,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-15</div>
                 <h3><a href="trickywords-why-your-brain-craves-word-puzzles-the-science-of-cognitive-calm.html">Why Your Brain Craves Word Puzzles: The Science of Cognitive Calm</a></h3>
                 <p>Discover why word puzzles are the ultimate stress-free brain sanctuary. Explore the science of cognitive maintenance and sharpen your mind with Tricky Words.</p>
@@ -216,6 +274,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-15</div>
                 <h3><a href="herbloom-stop-cycle-syncing-until-you-read-this-the-real-biological-truth.html">Stop Cycle Syncing Until You Read This: The Real Biological Truth</a></h3>
                 <p>Tired of feeling like a different person every week? Discover the science of cycle syncing and how to align your nutrition with your body&#x27;s real rhythms.</p>
@@ -229,6 +288,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-15</div>
                 <h3><a href="habitai-stop-tracking-your-habits-why-your-brain-needs-if-then-autopilot.html">Stop Tracking Your Habits: Why Your Brain Needs &#x27;If-Then&#x27; Autopilot</a></h3>
                 <p>Ditch the burnout of manual habit tracking. Learn how &#x27;If-Then&#x27; planning and HabitAI automate your success to eliminate decision fatigue for good.</p>
@@ -242,6 +302,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-14</div>
                 <h3><a href="celestia-stargazing-tonight-why-your-dreams-are-mirroring-the-night-sky.html">Stargazing Tonight: Why Your Dreams Are Mirroring the Night Sky</a></h3>
                 <p>Stop ignoring your dreams. Discover how your subconscious aligns with tonight&#x27;s planets using Celestia&#x27;s NASA-backed sky map and AI dream interpretation.</p>
@@ -255,6 +316,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-14</div>
                 <h3><a href="trickywords-why-quiz-means-search-the-10-second-brain-reset.html">Why &#x27;Quiz&#x27; Means Search: The 10-Second Brain Reset</a></h3>
                 <p>Discover the hidden Old English root of &#x27;quiz&#x27; and how a 10-second word search resets your brain. Explore offline cognitive maintenance.</p>
@@ -268,6 +330,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-14</div>
                 <h3><a href="habitai-stop-trying-to-change-your-life-the-2-minute-habit-reset-strateg.html">Stop Trying to Change Your Life: The 2-Minute Habit Reset Strategy</a></h3>
                 <p>Ditch the willpower struggle. Discover how 2-minute micro-habits and AI automation eliminate decision fatigue to build lasting, effortless routines.</p>
@@ -281,6 +344,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-14</div>
                 <h3><a href="herbloom-stop-guessing-why-your-luteal-phase-fatigue-needs-data-not-just-.html">Stop Guessing: Why Your Luteal Phase Fatigue Needs Data, Not Just Vibes</a></h3>
                 <p>Tired of unpredictable fatigue? Learn how neurotransmitter shifts drive your luteal phase and use data-backed nutrition to reclaim your biological rhythm.</p>
@@ -294,6 +358,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-13</div>
                 <h3><a href="celestia-why-your-dreams-are-cosmic-maps-decoding-your-subconscious-tonig.html">Why Your Dreams Are Cosmic Maps: Decoding Your Subconscious Tonight</a></h3>
                 <p>Stop ignoring your dreams. Discover why your brain&#x27;s REM cycles align with tonight&#x27;s planetary dance in this guide to unlocking your personal destiny.</p>
@@ -307,6 +372,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-13</div>
                 <h3><a href="trickywords-why-your-brain-craves-word-puzzles-the-secret-to-mental-clarity.html">Why Your Brain Craves Word Puzzles: The Secret to Mental Clarity</a></h3>
                 <p>Discover why word puzzles are the ultimate low-stress self-care. Boost your vocabulary and cognitive sharpness with Tricky Words&#x27; hand-crafted, offline challenges.</p>
@@ -320,6 +386,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-13</div>
                 <h3><a href="herbloom-why-your-caffeine-hits-differently-decoding-your-cycle-s-rhythm.html">Why Your Caffeine Hits Differently: Decoding Your Cycle&#x27;s Rhythm</a></h3>
                 <p>Stop guessing your hormones. Discover how neurotransmitter shifts change your energy and how to sync your nutrition for true biological agency.</p>
@@ -333,6 +400,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-13</div>
                 <h3><a href="habitai-stop-tracking-steps-the-2-minute-reset-that-rebuilds-self-trust.html">Stop Tracking Steps: The 2-Minute Reset That Rebuilds Self-Trust</a></h3>
                 <p>Stop chasing lofty resolutions. Discover the 2-minute morning reset backed by behavioral science to automate your success and eliminate decision fatigue today.</p>
@@ -346,6 +414,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-12</div>
                 <h3><a href="celestia-why-your-brain-dreams-of-teeth-and-what-the-stars-say-tonight.html">Why Your Brain Dreams of Teeth and What the Stars Say Tonight</a></h3>
                 <p>Decode your recurring dreams with the latest neuroscience and see what planets are glowing above you right now using the Celestia stargazing and dream tracker.</p>
@@ -359,6 +428,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-12</div>
                 <h3><a href="herbloom-stop-drinking-coffee-the-same-way-your-hormones-are-begging-for-.html">Stop Drinking Coffee the Same Way: Your Hormones Are Begging for This</a></h3>
                 <p>Ever feel like a stranger in your own body? Discover how to sync your caffeine and nutrition to your cycle for real hormonal relief—no guesswork required.</p>
@@ -372,6 +442,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-12</div>
                 <h3><a href="habitai-stop-the-doom-scroll-use-if-then-logic-to-hack-your-morning-habi.html">Stop the Doom-Scroll: Use If-Then Logic to Hack Your Morning Habits</a></h3>
                 <p>Break the cycle of morning doom-scrolling. Learn how to use if-then planning and HabitAI to automate your productivity and reclaim your focus in just 2 minutes.</p>
@@ -385,6 +456,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-11</div>
                 <h3><a href="celestia-three-planets-visible-tonight-decode-your-dreams-with-celestia.html">Three Planets Visible Tonight: Decode Your Dreams With Celestia</a></h3>
                 <p>Venus, Mars, and Mercury are visible tonight. Learn how to use live NASA sky data and REM neuroscience to decode your subconscious patterns.</p>
@@ -398,6 +470,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-11</div>
                 <h3><a href="herbloom-your-brain-plays-a-new-song-each-month-cycle-syncing-science.html">Your Brain Plays a New Song Each Month: Cycle Syncing Science</a></h3>
                 <p>Stop feeling like a stranger in your body. Discover how luteal phase neurotransmitter shifts drive fatigue, and how cycle-synced nutrition restores your energy.</p>
@@ -411,6 +484,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-11</div>
                 <h3><a href="habitai-your-brain-can-schedule-habits-automatically-the-2-minute-trick.html">Your Brain Can Schedule Habits Automatically: The 2-Minute Trick</a></h3>
                 <p>Stop fighting decision fatigue. Learn how if-then planning and 2-minute micro-habits hack your brain&#x27;s automatic pilot for sustainable focus.</p>
@@ -424,6 +498,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-10</div>
                 <h3><a href="celestia-why-your-dreams-change-when-saturn-goes-direct-a-cosmic-decoder.html">Why Your Dreams Change When Saturn Goes Direct: A Cosmic Decoder</a></h3>
                 <p>Discover how Saturn direct and REM sleep neuroscience collide. Use our dream interpretation app and live sky map to decode your subconscious tonight.</p>
@@ -437,6 +512,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-09</div>
                 <h3><a href="celestia-stargazing-tonight-decode-your-dreams-using-real-cosmic-alignmen.html">Stargazing Tonight: Decode Your Dreams Using Real Cosmic Alignments</a></h3>
                 <p>Stop ignoring your dreams. Discover how to sync your subconscious patterns with the live night sky using Celestia’s NASA-backed stargazing and dream analysis.</p>
@@ -450,6 +526,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-09</div>
                 <h3><a href="trickywords-spot-the-enigma-in-10-seconds-a-brain-boosting-word-puzzle-chall.html">Spot the Enigma in 10 Seconds: A Brain‑Boosting Word Puzzle Challenge</a></h3>
                 <p>Only 3% can spot the hidden Enigma in a 10‑second flash. Discover why this quick word‑search hack sharpens vocab, eases commute stress, and backs science.</p>
@@ -463,6 +540,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-09</div>
                 <h3><a href="herbloom-stop-feeling-like-a-stranger-your-guide-to-cycle-syncing-nutriti.html">Stop Feeling Like a Stranger: Your Guide to Cycle-Syncing Nutrition</a></h3>
                 <p>Ever feel like your body is a mystery? Discover how your menstrual cycle dictates energy and how to sync your meals for hormone-balanced, symptom-free days.</p>
@@ -476,6 +554,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-09</div>
                 <h3><a href="habitai-your-300-item-to-do-list-is-cognitive-debt-the-2-minute-reset.html">Your 300-Item To-Do List Is Cognitive Debt: The 2-Minute Reset</a></h3>
                 <p>Stop drowning in task debt. Learn how to use 2-minute implementation intentions to clear mental clutter and rebuild your focus using behavioral science.</p>
@@ -489,6 +568,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-08</div>
                 <h3><a href="trickywords-why-quiz-sounds-french-the-10-second-brain-hack-that-actually-wo.html">Why &#x27;Quiz&#x27; Sounds French: The 10-Second Brain Hack That Actually Works</a></h3>
                 <p>Discover why &#x27;quiz&#x27; sounds like &#x27;quis&#x27; and how 2-minute word puzzles boost cognitive sharpness. Explore the science of productive relaxation.</p>
@@ -502,6 +582,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-08</div>
                 <h3><a href="herbloom-stop-the-cortisol-cocktail-sync-your-life-to-your-cycle-today.html">Stop the Cortisol Cocktail: Sync Your Life to Your Cycle Today</a></h3>
                 <p>Tired of feeling like a passenger in your own body? Discover how to decode your hormones, ditch the cortisol spikes, and sync your life with science.</p>
@@ -515,6 +596,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-08</div>
                 <h3><a href="habitai-stop-trying-to-change-your-life-the-2-minute-habit-reset-that-wo.html">Stop Trying to Change Your Life: The 2-Minute Habit Reset That Works</a></h3>
                 <p>Stop the cycle of habit failure. Discover the 2-minute micro-habit reset backed by behavioral science to eliminate decision fatigue and build lasting consistency.</p>
@@ -528,6 +610,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-07</div>
                 <h3><a href="habitai-the-2-minute-morning-reset-science-backed-habits-for-real-humans.html">The 2-Minute Morning Reset: Science-Backed Habits for Real Humans</a></h3>
                 <p>Stop the 14-goal burnout. Learn how 2-minute micro-habits and if-then planning reset your brain for sustainable success without the toxic hustle culture.</p>
@@ -541,6 +624,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-07</div>
                 <h3><a href="celestia-tonight-s-sky-decoding-your-recurring-dreams.html">Tonight’s Sky: Decoding Your Recurring Dreams</a></h3>
                 <p>Discover how REM sleep neuroscience and tonight’s live planetary positions unlock the hidden meaning of your recurring dreams. Explore the cosmic link.</p>
@@ -554,6 +638,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-06</div>
                 <h3><a href="herbloom-is-cortisol-face-real-why-your-cycle-syncing-needs-a-luteal-rese.html">Is &#x27;Cortisol Face&#x27; Real? Why Your Cycle Syncing Needs a Luteal Reset</a></h3>
                 <p>Discover the science of &#x27;Cortisol Face&#x27; and how neurotransmitter shifts during your luteal phase impact inflammation. Learn to sync your cycle with Her Bloom.</p>
@@ -567,6 +652,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-06</div>
                 <h3><a href="habitai-stop-sabotaging-your-mornings-the-2-minute-brain-reset-strategy.html">Stop Sabotaging Your Mornings: The 2-Minute Brain Reset Strategy</a></h3>
                 <p>Stop overcomplicating your morning. Discover how science-backed 2-minute micro-habits use &#x27;If-Then&#x27; logic to bypass decision fatigue and rewire your brain chemistry.</p>
@@ -580,6 +666,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-05</div>
                 <h3><a href="celestia-why-your-dreams-and-the-stars-are-closer-than-you-think.html">Why Your Dreams and the Stars Are Closer Than You Think</a></h3>
                 <p>Ever wonder what the stars say about your subconscious? Decode your dreams and track live planetary movements tonight with the Celestia: Stars &amp; Dreams app.</p>
@@ -593,6 +680,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-05</div>
                 <h3><a href="trickywords-why-your-brain-craves-word-puzzles-the-science-of-mental-sharpen.html">Why Your Brain Craves Word Puzzles: The Science of Mental Sharpening</a></h3>
                 <p>Discover why word puzzles are the ultimate productive escapism. Learn how to sharpen your cognitive health with offline word challenges and linguistic secrets.</p>
@@ -606,6 +694,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-05</div>
                 <h3><a href="herbloom-why-you-feel-like-a-failure-the-science-of-cycle-syncing-your-li.html">Why You Feel Like a Failure: The Science of Cycle-Syncing Your Life</a></h3>
                 <p>Stop blaming your willpower for fatigue. Discover how your neurotransmitters shift during your cycle and how to reclaim your agency with science-backed habits.</p>
@@ -619,6 +708,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-05</div>
                 <h3><a href="habitai-stop-trying-to-change-your-life-the-2-minute-morning-reset.html">Stop Trying to Change Your Life: The 2-Minute Morning Reset</a></h3>
                 <p>Stop relying on willpower to build habits. Use &#x27;if-then&#x27; implementation intentions and automated tracking to bypass procrastination and reclaim your focus today.</p>
@@ -632,6 +722,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-04</div>
                 <h3><a href="celestia-three-planets-above-your-roof-tonight-decode-your-dreams-with-th.html">Three Planets Above Your Roof Tonight: Decode Your Dreams with the Sky</a></h3>
                 <p>Three planets are visible tonight. Learn how to use live NASA sky data and psychology to decode your subconscious dreams in just fifteen seconds.</p>
@@ -645,6 +736,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-04</div>
                 <h3><a href="trickywords-unlock-brain-boosts-with-a-10-second-word-puzzle-challenge.html">Unlock Brain Boosts with a 10‑Second Word Puzzle Challenge</a></h3>
                 <p>Tap into a 10‑second word‑search sprint with Tricky Words, where each hidden term fires dopamine, builds offline vocab, and doubles as a mental spa—scientifically proven, surprisingly fun, and perfect for commuter calm.</p>
@@ -658,6 +750,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-04</div>
                 <h3><a href="herbloom-midnight-snack-party-luteal-cravings-explained-solved.html">Midnight Snack Party? Luteal Cravings Explained &amp; Solved</a></h3>
                 <p>Discover why your midnight cravings spike during the luteal phase, the science behind them, and 3 hormone‑friendly snack hacks to keep your mood and energy steady.</p>
@@ -671,6 +764,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-04</div>
                 <h3><a href="habitai-stop-overcomplicating-the-2-minute-habit-hack-for-burnout-recove.html">Stop Overcomplicating: The 2-Minute Habit Hack for Burnout Recovery</a></h3>
                 <p>Ditch the toxic hustle. Learn how to use if-then implementation intentions to bypass evening decision fatigue and build effortless, sustainable micro-habits.</p>
@@ -684,6 +778,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-03</div>
                 <h3><a href="celestia-tonight-s-sky-decode-your-dream-patterns-lunar-pull.html">Tonight&#x27;s Sky: Decode Your Dream Patterns &amp; Lunar Pull</a></h3>
                 <p>Discover the REM sleep secrets behind your dreams. Use live NASA sky data and AI dream analysis to decode your subconscious tonight.</p>
@@ -697,6 +792,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-03</div>
                 <h3><a href="trickywords-10-second-word-hunt-sharpen-your-brain-with-tricky-words.html">10‑Second Word Hunt: Sharpen Your Brain with Tricky Words</a></h3>
                 <p>Only 3% spot all hidden words in 10 seconds. Dive into a fast‑paced word‑search challenge, discover surprising etymologies, and learn how Tricky Words turns a mental reset into a daily brain‑boost.</p>
@@ -710,6 +806,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-03</div>
                 <h3><a href="herbloom-is-cycle-syncing-real-the-neuroscience-of-your-monthly-shift.html">Is Cycle Syncing Real? The Neuroscience of Your Monthly Shift</a></h3>
                 <p>Discover the science of cycle syncing. Learn how neurotransmitters shift and why your productivity isn&#x27;t linear based on 2025 PubMed research. Cycle smarter.</p>
@@ -723,6 +820,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-03</div>
                 <h3><a href="habitai-stop-logging-habits-2-minute-micro-habits-that-run-themselves.html">Stop Logging Habits: 2‑Minute Micro‑Habits That Run Themselves</a></h3>
                 <p>Discover how a 2‑minute if‑then habit can replace endless logging, with science‑backed tricks, a surprise night‑sky feature, and HabitAI’s frictionless automation—all in under five minutes a day.</p>
@@ -736,6 +834,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Tricky Words: Word Search Game · 2026-12-02</div>
                 <h3><a href="trickywords-why-ghoti-sounds-like-fish-the-science-of-tricky-english-words.html">Why &#x27;Ghoti&#x27; Sounds Like Fish: The Science of Tricky English Words</a></h3>
                 <p>Ever wondered why &#x27;ghoti&#x27; equals fish? Explore the bizarre linguistics of English, the cognitive benefits of puzzles, and how to sharpen your mind effortlessly.</p>
@@ -749,6 +848,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-02</div>
                 <h3><a href="celestia-tonight-s-three-bright-planets-reveal-what-your-dreams-really-me.html">Tonight’s Three Bright Planets Reveal What Your Dreams Really Mean</a></h3>
                 <p>Discover how Mercury, Venus and Mars lighting up the night sky can decode your REM symbols. Use Celestia’s live map &amp; AI journal for a personal cosmic guide.</p>
@@ -762,6 +862,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-02</div>
                 <h3><a href="herbloom-why-your-brain-feels-different-the-science-of-luteal-phase-shift.html">Why Your Brain Feels Different: The Science of Luteal Phase Shifts</a></h3>
                 <p>Stop guessing why you feel different. Discover the neurotransmitter science behind your luteal phase and how cycle syncing restores your energy and focus.</p>
@@ -775,6 +876,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">HabitAI: Daily Habit Tracker · 2026-12-02</div>
                 <h3><a href="habitai-why-discipline-is-a-trap-the-neuroscience-of-2-minute-habit-loop.html">Why Discipline is a Trap: The Neuroscience of 2-Minute Habit Loops</a></h3>
                 <p>Stop chasing discipline. Discover why &#x27;if-then&#x27; planning and the 2-minute rule are scientifically superior for building habits without the burnout.</p>
@@ -788,6 +890,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Celestia: Stars &amp; Dreams · 2026-12-01</div>
                 <h3><a href="celestia-mapping-the-fourth-dimension-how-your-rem-dreams-connect-to-the-.html">Mapping the Fourth Dimension: How Your REM Dreams Connect to the Cosmos</a></h3>
                 <p>Stop blaming your subconscious for confusing dreams. Learn how REM science and celestial patterns explain your journey through the fourth dimension today.</p>
@@ -801,6 +904,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-01</div>
                 <h3><a href="herbloom-why-your-workout-feels-like-a-failure-the-science-of-luteal-fati.html">Why Your Workout Feels Like a Failure: The Science of Luteal Fatigue</a></h3>
                 <p>Stop blaming your willpower. Learn how neurotransmitter shifts and hormonal changes cause luteal phase fatigue and how cycle syncing restores your energy.</p>
@@ -814,6 +918,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-01</div>
                 <h3><a href="herbloom-why-you-feel-like-a-different-person-master-your-hormonal-rhythm.html">Why You Feel Like a Different Person: Master Your Hormonal Rhythm</a></h3>
                 <p>Tired of feeling like your body is a mystery? Learn how to decode your cycle with evidence-based insights and reclaim control over your hormonal health today.</p>
@@ -827,6 +932,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-01</div>
                 <h3><a href="herbloom-stop-guessing-how-to-finally-master-your-luteal-phase-energy-shi.html">Stop Guessing: How to Finally Master Your Luteal Phase Energy Shifts</a></h3>
                 <p>Tired of feeling like a stranger to your own body? Discover the science behind luteal phase fatigue and how to sync your life with your hormonal rhythm.</p>
@@ -840,6 +946,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);f
 
             <article class="post-card">
               <div>
+                
                 <div class="tag">Her Bloom Cycle Sync · 2026-12-01</div>
                 <h3><a href="herbloom-stop-blaming-your-body-understanding-your-cycle-s-biological-rhy.html">Stop Blaming Your Body: Understanding Your Cycle’s Biological Rhythm</a></h3>
                 <p>Tired of feeling like your body is a stranger? Discover the science of cycle syncing to turn hormonal chaos into predictable, actionable daily routines today.</p>
