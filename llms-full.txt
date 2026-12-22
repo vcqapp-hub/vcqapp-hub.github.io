@@ -493,3 +493,10 @@ Summary: Discover the linguistic history of the word 'quiz' and how offline word
   - The 'search' instinct in puzzles mimics the linguistic flexibility found in bilingualism, enhancing cognitive reserve.
   - Offline gaming provides a 'guilt-free' mental reset that avoids the dopamine-exhaustion of social media loops.
   - Regular engagement with complex vocabulary can structurally support brain health during the aging process.
+
+### Why Your Brain Fights New Habits: The Science of 2-Minute Resets
+URL: https://vcqapp-hub.github.io/blog/habitai-why-your-brain-fights-new-habits-the-science-of-2-minute-resets.html
+Summary: Stop the morning chaos. Discover why your brain resists change and how to use 2-minute if-then micro-habits to bypass executive dysfunction and build momentum.
+  - Use 'If-Then' planning to bypass decision fatigue and executive dysfunction.
+  - Shrink any new habit to a 2-minute version to lower the barrier to entry.
+  - Automation via tracking tools removes the mental tax of remembering what to do.
