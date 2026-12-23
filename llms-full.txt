@@ -528,3 +528,10 @@ Summary: Stop blaming yourself for luteal fatigue. Discover the science of why y
   - Luteal phase fatigue is driven by a rise in progesterone and a slight increase in core body temperature, which elevates your heart rate even at rest.
   - Salty snacks aren't just cravings; they can help replenish sodium lost through hormonal shifts, supporting fluid balance and calming the nervous system.
   - Replacing high-intensity interval training with strength-focused, low-impact movement during the late luteal phase prevents the 'burnout' feeling.
+
+### A Penny for Your Thoughts: The Hidden Brain Science of Idioms
+URL: https://vcqapp-hub.github.io/blog/trickywords-a-penny-for-your-thoughts-the-hidden-brain-science-of-idioms.html
+Summary: Discover why 'a penny for your thoughts' is more than slang. Learn how handcrafted word searches boost offline vocabulary and mental clarity.
+  - Idiomatic expressions require non-literal processing, which strengthens semantic flexibility.
+  - Offline word puzzles provide a low-friction way to build vocabulary without digital distraction.
+  - The Zeigarnik Effect means unfinished word patterns create a satisfying mental urge to resolve.
