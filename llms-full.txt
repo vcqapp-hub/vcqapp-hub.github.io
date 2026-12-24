@@ -553,3 +553,10 @@ Summary: Discover the 2-minute rule and habit tracking secrets that stop procras
   - The '2-Minute Rule' transforms intimidating goals into tiny, non-threatening entry points that bypass the amygdala.
   - Automated data syncing via Google Health Connect removes the 'manual entry friction' that kills most habit streaks.
   - Predictive streak protection acknowledges low-energy days, preventing the 'all-or-nothing' shame spiral.
+
+### Luteal Phase Fatigue: Why It Feels Like Bricks on Your Shoes
+URL: https://vcqapp-hub.github.io/blog/herbloom-luteal-phase-fatigue-why-it-feels-like-bricks-on-your-shoes.html
+Summary: Stop blaming yourself for 'luteal brain.' Discover the science behind cycle syncing for fatigue, partner support, and how to reclaim your energy today.
+  - Luteal fatigue is a metabolic reality—your resting heart rate and body temperature are literally higher.
+  - Partner syncing reduces 'invisible labor' by validating your physical state through shared data.
+  - Phase-specific nutrition, like slow-burning carbohydrates, prevents the glucose crashes that mimic depression.
