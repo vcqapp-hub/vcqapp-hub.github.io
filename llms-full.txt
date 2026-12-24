@@ -545,4 +545,11 @@ Summary: Stop scrolling through anxious feeds. Learn how to bridge the gap betwe
 
 ### Celestia
 URL: https://vcqapp-hub.github.io/blog/celestia-celestia.html
-Summary: 
+Summary:
+
+### Why Your Phone Knows You’ll Skip the Gym Before You Do
+URL: https://vcqapp-hub.github.io/blog/habitai-why-your-phone-knows-you-ll-skip-the-gym-before-you-do.html
+Summary: Discover the 2-minute rule and habit tracking secrets that stop procrastination. Learn how behavioral science and Google Health Connect protect your streaks.
+  - The '2-Minute Rule' transforms intimidating goals into tiny, non-threatening entry points that bypass the amygdala.
+  - Automated data syncing via Google Health Connect removes the 'manual entry friction' that kills most habit streaks.
+  - Predictive streak protection acknowledges low-energy days, preventing the 'all-or-nothing' shame spiral.
