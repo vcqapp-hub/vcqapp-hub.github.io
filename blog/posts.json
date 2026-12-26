@@ -1,5 +1,16 @@
 [
   {
+    "filename": "celestia-why-your-dreams-matter-stargazing-and-the-science-of-sleep.html",
+    "title": "Why Your Dreams Matter: Stargazing and the Science of Sleep",
+    "app_id": "celestia",
+    "app_name": "Celestia: Stars & Dreams",
+    "web_url": "https://vcqapp-hub.github.io/celestia/",
+    "date": "2026-12-26",
+    "read_min": 6,
+    "description": "Discover the scientific link between REM sleep, creative brain activity, and the cosmos. Learn how Celestia connects your dreams to real astronomical events.",
+    "cover": "covers/celestia-why-your-dreams-matter-stargazing-and-the-science-of-sleep.jpg"
+  },
+  {
     "filename": "trickywords-post-holiday-reset-why-word-puzzles-reclaim-your-cognitive-flow.html",
     "title": "Post-Holiday Reset: Why Word Puzzles Reclaim Your Cognitive Flow",
     "app_id": "trickywords",
