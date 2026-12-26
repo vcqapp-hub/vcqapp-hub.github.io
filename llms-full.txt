@@ -609,3 +609,10 @@ Summary: Stop failing at small things. Learn how the 2-minute rule and predictiv
   - The 2-minute rule prevents cognitive dissonance by making the barrier to entry lower than the urge to quit.
   - Predictive streak protection is essential for maintaining momentum during irregular weekend sleep/wake patterns.
   - Automating data via Google Health Connect removes the 'manual entry friction' that kills 90% of habit apps.
+
+### Luteal Phase Fatigue: Why Your Workout Feels Like a Marathon
+URL: https://vcqapp-hub.github.io/blog/herbloom-luteal-phase-fatigue-why-your-workout-feels-like-a-marathon.html
+Summary: Tired of feeling physically broken? Discover why your luteal phase fatigue is real and how to cycle-sync your way to better energy without the corporate fluff.
+  - Luteal phase fatigue is a physiological response to rising progesterone, not a lack of discipline.
+  - Cycle-syncing allows you to adjust workout intensity to match your body's fluctuating metabolic demands.
+  - Strategic nutrition, like complex carbohydrates and warming spices, can help stabilize energy levels during the premenstrual window.
