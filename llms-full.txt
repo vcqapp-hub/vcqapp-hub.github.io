@@ -637,3 +637,10 @@ Summary: Stop the morning phone scroll. Learn how the 2-minute rule and Google H
   - The 2-minute rule prevents the 'all-or-nothing' mental collapse on busy days.
   - Morning phone detoxing works best when replaced by a physical micro-habit, not empty time.
   - Automated syncing via Google Health Connect removes the 'manual entry friction' that kills most streaks.
+
+### Unlock Your Hormones: How Cycle‑Synced Meals Boost Energy & Mood
+URL: https://vcqapp-hub.github.io/blog/herbloom-unlock-your-hormones-how-cycle-synced-meals-boost-energy-mood.html
+Summary: Discover why your workouts feel harder each week and how Her Bloom’s hidden recipe engine tailors meals to your luteal, follicular, and ovulatory phases for real relief.
+  - Phase‑aligned meals keep blood sugar steady and reduce luteal fatigue.
+  - Her Bloom’s hidden recipe engine pulls real‑time nutrition data for each cycle stage.
+  - Simple swaps in carbs, protein, and fats can boost workout recovery by up to 20%.
