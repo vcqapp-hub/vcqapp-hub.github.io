@@ -658,3 +658,10 @@ Summary: Master micro-stacking with the 2-minute rule. Learn how HabitAI uses Go
   - Reduce every new habit to a version that takes less than 120 seconds to complete.
   - Use automated syncing like Google Health Connect to remove the friction of manual data entry.
   - Prioritize 'streak protection' over perfection to maintain long-term neurological momentum.
+
+### Why Your Workout Feels Harder on Day 21: A Cycle Syncing Guide
+URL: https://vcqapp-hub.github.io/blog/herbloom-why-your-workout-feels-harder-on-day-21-a-cycle-syncing-guide.html
+Summary: Discover the science behind luteal phase fatigue and how to adjust your workouts and diet for real relief. Master cycle syncing with evidence-based tips.
+  - Progesterone increases core body temperature and heart rate, making exercise feel more intense.
+  - The follicular phase is the optimal time for high-intensity training due to higher estrogen levels.
+  - Strategic nutrition, like complex carbohydrates and magnesium-rich foods, can mitigate late-cycle fatigue.
