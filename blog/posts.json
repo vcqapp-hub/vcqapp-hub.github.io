@@ -1,5 +1,17 @@
 [
   {
+    "filename": "celestia-stop-ignoring-your-dreams-how-space-weather-decodes-your-subcons.html",
+    "title": "Stop Ignoring Your Dreams: How Space Weather Decodes Your Subconscious",
+    "app_id": "celestia",
+    "app_name": "Celestia: Stars & Dreams",
+    "web_url": "https://vcqapp-hub.github.io/celestia/",
+    "date": "2026-12-31",
+    "read_min": 6,
+    "description": "Stop ignoring your dreams—your subconscious is data. Discover how space weather, REM sleep, and Jungian analysis reveal your true self with Celestia: Stars & Dreams.",
+    "cover": "covers/celestia-stop-ignoring-your-dreams-how-space-weather-decodes-your-subcons.jpg",
+    "pin_image": "pins/celestia-stop-ignoring-your-dreams-how-space-weather-decodes-your-subcons.png"
+  },
+  {
     "filename": "trickywords-can-you-solve-this-the-hardest-word-puzzle-of-2026-revealed.html",
     "title": "Can You Solve This? The Hardest Word Puzzle of 2026 Revealed",
     "app_id": "trickywords",
@@ -1031,15 +1043,5 @@
     "date": "2026-12-01",
     "read_min": 6,
     "description": "Tired of feeling like a stranger to your own body? Discover the science behind luteal phase fatigue and how to sync your life with your hormonal rhythm."
-  },
-  {
-    "filename": "herbloom-stop-blaming-your-body-understanding-your-cycle-s-biological-rhy.html",
-    "title": "Stop Blaming Your Body: Understanding Your Cycle’s Biological Rhythm",
-    "app_id": "herbloom",
-    "app_name": "Her Bloom Cycle Sync",
-    "web_url": "https://vcqapp-hub.github.io/herbloom/",
-    "date": "2026-12-01",
-    "read_min": 5,
-    "description": "Tired of feeling like your body is a stranger? Discover the science of cycle syncing to turn hormonal chaos into predictable, actionable daily routines today."
   }
 ]
