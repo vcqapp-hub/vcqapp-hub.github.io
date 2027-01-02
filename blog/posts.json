@@ -1,5 +1,17 @@
 [
   {
+    "filename": "herbloom-why-your-luteal-phase-feels-like-carrying-a-20-lb-backpack.html",
+    "title": "Why Your Luteal Phase Feels Like Carrying a 20-Lb Backpack",
+    "app_id": "herbloom",
+    "app_name": "Her Bloom Cycle Sync",
+    "web_url": "https://vcqapp-hub.github.io/herbloom/",
+    "date": "2027-01-01",
+    "read_min": 6,
+    "description": "Ever wonder why you feel heavy in the second half of your cycle? Discover the physical science behind luteal fatigue and simple cycle-synced fixes.",
+    "cover": "covers/herbloom-why-your-luteal-phase-feels-like-carrying-a-20-lb-backpack.jpg",
+    "pin_image": "pins/herbloom-why-your-luteal-phase-feels-like-carrying-a-20-lb-backpack.png"
+  },
+  {
     "filename": "celestia-stop-ignoring-your-dreams-how-space-weather-decodes-your-subcons.html",
     "title": "Stop Ignoring Your Dreams: How Space Weather Decodes Your Subconscious",
     "app_id": "celestia",
@@ -1033,15 +1045,5 @@
     "date": "2026-12-01",
     "read_min": 6,
     "description": "Tired of feeling like your body is a mystery? Learn how to decode your cycle with evidence-based insights and reclaim control over your hormonal health today."
-  },
-  {
-    "filename": "herbloom-stop-guessing-how-to-finally-master-your-luteal-phase-energy-shi.html",
-    "title": "Stop Guessing: How to Finally Master Your Luteal Phase Energy Shifts",
-    "app_id": "herbloom",
-    "app_name": "Her Bloom Cycle Sync",
-    "web_url": "https://vcqapp-hub.github.io/herbloom/",
-    "date": "2026-12-01",
-    "read_min": 6,
-    "description": "Tired of feeling like a stranger to your own body? Discover the science behind luteal phase fatigue and how to sync your life with your hormonal rhythm."
   }
 ]
